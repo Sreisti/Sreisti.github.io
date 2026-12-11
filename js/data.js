@@ -54,6 +54,19 @@ const EDUCATION = [
             filter chips on experience.html */
 const EXPERIENCES = [
   {
+    title: "Vice President",
+    org: "STEAM Arts and Crafts Club (Indianapolis)",
+    category: "club",
+    context: ["Purdue", "In Person"],
+    start: "Aug 2026",
+    end: "Present",
+    bullets: [
+      "Plan, schedule, and run hands-on arts and crafts events spanning diverse mediums, such as traditional crafts, visual design, and custom builds, ensuring accessible materials and consistent attendance.",
+      "Co-lead and manage a growing community of about 50 student members at Purdue University in Indianapolis as Vice President, coordinating engagement, workshop logistics, and inclusive creative programming across engineering, science, and design majors.",
+      "Bridge technical tools and creative expression by designing workshops that pair digital and engineering with arts and crafts.",
+    ],
+  },
+  {
     title: "Undergraduate Student Researcher",
     org: "Anasori Layered Materials & Structures Lab",
     category: "research",
