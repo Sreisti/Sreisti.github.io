@@ -276,7 +276,7 @@ const PROJECTS = [
     situation:
 "For our ME 16400: Geometric and Annotation Modeling project at Purdue, my partner and I had to take a basic air engine design and make at least 60% changes to turn it into a working mechanism. The original plans had copyright limits and nominal fits, so we needed a real functional goal and clean drawings.",
     task:
-    "In Siemens NX, we needed to redesign a single-piston air engine to power a mechanical music box, naming the machine "The AeroChime" we had the box playing Beethoven's Für Elise with an 18-track pinned cylinder and 18-tine comb. My job was to model and detail my assigned air engine parts, check my partner's parts, make a custom flywheel, and put together the final engineering booklet and rendered 3D models.",
+    "In Siemens NX, we needed to redesign a single-piston air engine to power a mechanical music box, naming the machine The AeroChime. We had the box playing Beethoven's Für Elise with an 18-track pinned cylinder and 18-tine comb. My job was to model and detail my assigned air engine parts, check my partner's parts, make a custom flywheel, and put together the final engineering booklet and rendered 3D models.",
     action:
     "I used top-down and bottom-up modeling in Siemens NX to build and draw 15 air engine components, including the L-shaped base plate, shorter posts, rounded main bearings, cylinder, piston with sealing grooves, linkages, and steam chest. I switched key parts to stainless steel, added edge blends and chamfers for safety and durability, added tolerances and GD&T, made a custom 5-spoke flywheel with a music-note spoke and coupling hole, checked my partner's drawings, and helped put together the booklet and 3D renderings.",
     result:
