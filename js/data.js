@@ -284,7 +284,7 @@ const PROJECTS = [
   ],
   images: ["assets/projects/your-project.jpg"],
   tags: ["Siemens NX", "3D Modeling", "Mechanism Design", "Documentation"],
-  status: "completed", // or "in-progress" while you're still working on it
+  status: "completed", 
   links: { github: "https://github.com/you/repo" }, // demo also works; omit links you don't have
   },
   {
